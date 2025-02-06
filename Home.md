@@ -4,7 +4,7 @@
 
 Welcome to the **Excalibur** project documentation. This repository contains various **Excalibur** libraries and modules designed to support enterprise-level application development. The **Excalibur** framework provides robust solutions for hosting, job scheduling, data access, authorization, and more.
 
-**Happy coding! 🚀
+**Happy coding!** 🚀
 
 ## Getting Started
 
