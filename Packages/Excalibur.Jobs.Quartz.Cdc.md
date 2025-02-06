@@ -187,9 +187,13 @@ Exceptions encountered during job execution are logged and handled according to 
 ## Best Practices
 
 ✔ **Use Worker Services** - Background jobs should be **run inside a worker service**, not a web application.
+
 ✔ **Monitor Health Regularly** - Set up **alerts** based on degraded or unhealthy job states.
+
 ✔ **Optimize Cron Expressions** - Avoid **overlapping executions** by scheduling jobs at appropriate intervals.
+
 ✔ **Use Configuration for Dynamic Updates** - Modify `appsettings.json` **without recompiling** to adjust job execution frequency.
+
 ✔ **Ensure Database Connectivity** - Use **Excalibur.DataAccess.SqlServer** for managing database state in CDC jobs.
 
 ---

@@ -280,9 +280,13 @@ await app.InitializeElasticsearchIndexesAsync();
 ## Best Practices
 
 ✔ **Always implement `InitializeIndexAsync()`** in repository classes.
+
 ✔ **Call `InitializeElasticsearchIndexesAsync()`** during app startup.
+
 ✔ **Use dependency injection** to manage repositories cleanly.
+
 ✔ **Configure Elasticsearch settings in `appsettings.json`**.
+
 ✔ **Handle API exceptions gracefully** with built-in exception handling.
 
 ## Summary

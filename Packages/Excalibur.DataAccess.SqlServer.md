@@ -165,9 +165,13 @@ using SqlConnection connection = serviceProvider.BuildConnection("DefaultConnect
 ## Best Practices
 
 ✔ **Use `GetSqlConnection()`** to ensure connections are **opened and managed properly**.
+
 ✔ **Wrap `SqlDb` in a `using` statement** to **prevent connection leaks**.
+
 ✔ **Register health checks** in ASP.NET Core to monitor **database health**.
+
 ✔ **Leverage `IServiceProvider` for dependency injection** to avoid **hardcoded connections**.
+
 ✔ **Extend Dapper with custom type handlers** for improved **data conversion**.
 
 ---

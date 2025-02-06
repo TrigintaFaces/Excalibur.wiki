@@ -136,8 +136,11 @@ services.AddJobWatcher<MyJob, MyJobConfig>(configuration.GetSection("Jobs:MyJob"
 ## Best Practices
 
 ✔ Ensure jobs are **idempotent** to handle retries gracefully.
+
 ✔ Use **structured logging** (`ILogger`) for better observability.
+
 ✔ Monitor **health checks** to track job execution performance.
+
 ✔ **Leverage OpenTelemetry** for distributed tracing of job execution.
 
 ---

@@ -295,10 +295,15 @@ public class RequestHandler
 ## Best Practices
 
 ✔ **Use `AggregateRootBase<T>`** for all domain models that require consistency.
+
 ✔ **Use `IAggregateQuery<T>` for structured queries** to keep repositories clean.
+
 ✔ **Throw `DomainException`** to enforce domain rules and prevent invalid states.
+
 ✔ **Implement `IAggregateRepository<T, K>`** to standardize data access.
+
 ✔ **Use `IActivityContext`** to manage request and application metadata.
+
 ✔ **Raise domain events** using `RaiseEvent<TEvent>()` to maintain event-driven consistency.
 
 ---

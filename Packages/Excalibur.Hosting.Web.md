@@ -244,8 +244,11 @@ private static IApplicationBuilder UseClientAddressMiddleware(this IApplicationB
 ## Best Practices
 
 ✔ **Ensure middleware order is correct** (`UseExcaliburWebHost()` should be placed **before** MVC in `Configure`).
+
 ✔ **Use structured logging** with `ILogger` for better observability.
+
 ✔ **Implement versioning strategies** to support **backward compatibility**.
+
 ✔ **Leverage `GlobalExceptionHandler`** to standardize API error responses.
 
 ---

@@ -253,9 +253,13 @@ builder.Services.AddScoped<IOutboxMessageDispatcher, MassTransitOutboxMessageDis
 ## Best Practices
 
 ✔ **Use `AddExcaliburDataServices()`** to automatically register **repositories and outbox services**.
+
 ✔ **Ensure** `**IOutboxMessageDispatcher**` **is registered** for proper event dispatching.
+
 ✔ **Leverage `IAggregateRepository<T>`** for **structured aggregate management**.
+
 ✔ Extend **`IOutboxMessageDispatcher`** to support different messaging platforms or use **MediatR** to dispatch domain events and handle them asynchronously.
+
 ✔ **Configure Dapper and JSON serialization** for **optimized data access**.
 
 ---

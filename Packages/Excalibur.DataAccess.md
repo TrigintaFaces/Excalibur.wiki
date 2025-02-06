@@ -367,10 +367,15 @@ CommandDefinition cmd = new CommandDefinition(
 ## Best Practices
 
 ✔ **Use `BatchEnumerator<T>`** for large datasets to **reduce memory footprint**.
+
 ✔ **Use `DataRequest<TModel>`** for structured query encapsulation.
+
 ✔ **Ensure `Db` handles connections properly** - always **open before use & close after completion**.
+
 ✔ **Process events sequentially** using `OrderedEventProcessor` to **avoid race conditions**.
+
 ✔ **Implement queue-based processing** with `InMemoryDataQueue<TRecord>` for **scalable workflows**.
+
 ✔ **Use `DbTimeouts`** to prevent long-running queries from **blocking resources indefinitely**.
 
 ---

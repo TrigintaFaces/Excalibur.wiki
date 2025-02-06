@@ -212,8 +212,11 @@ var lastState = await cdcStateStore.GetLastProcessedPositionAsync("MyDatabaseCon
 ## Best Practices
 
 ✔ **Enable CDC in SQL Server** before using this package.
+
 ✔ **Use `ProcessCdcChangesAsync()`** to consume CDC changes asynchronously.
+
 ✔ **Store & track LSNs** to prevent duplicate processing.
+
 ✔ **Register handlers via DI** to ensure proper resolution.
 
 ---

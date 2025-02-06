@@ -222,9 +222,13 @@ await dataOrchestrationManager.ProcessDataTasks();
 ## Best Practices
 
 ✔ **Use `AddDataProcessing()`** to automatically discover processors and handlers.
+
 ✔ **Use `BatchedDataProcessor<T>`** for efficient batch processing.
+
 ✔ **Implement `IRecordHandler<T>`** to define how each record is handled.
+
 ✔ **Keep handlers lightweight** to prevent bottlenecks.
+
 ✔ **Configure batch sizes** for optimal performance.
 
 ---
