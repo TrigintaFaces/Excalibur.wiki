@@ -2,7 +2,7 @@
 
 ## Overview
 
-**Excalibur.Application** provides structured, maintainable application logic using MediatR. It introduces robust validation, logging, transaction handling, and metric tracking. By leveraging Excaliburâ€™s design patterns, developers can create scalable, maintainable applications. This package introduces a standardized approach for processing commands, queries, notifications, and jobs using MediatR, alongside validation, logging, transactions, and metrics tracking.
+**Excalibur.Application** provides structured, maintainable application logic using MediatR. It introduces robust validation, logging, transaction handling, and metric tracking. By leveraging Excalibur's design patterns, developers can create scalable, maintainable applications. This package introduces a standardized approach for processing commands, queries, notifications, and jobs using MediatR, alongside validation, logging, transactions, and metrics tracking.
 
 ---
 
@@ -67,7 +67,7 @@ Pipeline behaviors enhance MediatR request processing by adding logging, validat
 | ---------------------- | ----------------------------------------------------------------------------------- |
 | `CommandBase`          | Represents a command that modifies state (e.g., create, update, delete operations). |
 | `QueryBase<TResponse>` | Represents a query that retrieves data.                                             |
-| `NotificationBase`     | Represents an event notification (used with MediatRâ€™s publish-subscribe model).   |
+| `NotificationBase`     | Represents an event notification (used with MediatR's publish-subscribe model).     |
 | `JobBase`              | Represents a background job.                                                        |
 
 ### 4. Validation Support

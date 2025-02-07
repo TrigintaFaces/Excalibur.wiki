@@ -127,7 +127,7 @@ Instead of writing **inline SQL queries** scattered throughout your codebase, yo
 
 ✅ **Encapsulates SQL Logic** - Eliminates scattered raw queries and **centralizes query logic**.
 
-✅ **Enhances Maintainability** - Query modifications **donâ€™t require codebase-wide changes**.
+✅ **Enhances Maintainability** - Query modifications **don't require codebase-wide changes**.
 
 ✅ **Encourages Reusability** - Queries can be **shared** across multiple services.
 

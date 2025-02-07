@@ -175,7 +175,7 @@ await processor.ProcessCdcChangesAsync(CancellationToken.None);
 
 🔹 *Registers **CDC handlers** dynamically via **dependency injection** (DI).*
 
-**And thatâ€™s it!** Now your application will **automatically detect and process database changes** without extra setup!
+**And that's it!** Now your application will **automatically detect and process database changes** without extra setup!
 
 ---
 
